@@ -248,7 +248,7 @@
         var pitch = p.pitch + 0.12 * Math.sin(0.11 * t + 1) + this.pitchOff;
         var cyw = Math.cos(yaw), syw = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
         var PERSP = 3.2;
-        var base = Math.max(0.6, Math.min(1.25, w / 420));
+        var base = Math.max(0.9, Math.min(1.5, w / 280));   // dot size
 
         function project(x, y, z, i) {
             var x1 = x * cyw + z * syw;

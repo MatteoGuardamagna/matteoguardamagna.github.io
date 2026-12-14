@@ -1,18 +1,18 @@
 /*
- * Plain academic page: DM Sans body, Nunito lead lines, navy background, one ice-blue accent.
+ * Plain academic page: DM Sans body, Nunito lead lines, ivory page, dark green ink.
  * The site always uses this palette, whatever the visitor's system theme.
  */
 :root {
-    --bg: #0c111d;
-    --text: #e6e9ef;
-    --muted: #98a2b6;
-    --bar: #131a2b;
-    --line: #252f47;
-    --lead: #9cc8ff;
-    --link: #9cc8ff;
-    --point: #dfe5f5;     /* read by js/manifolds.js */
-    --accent: #9cc8ff;    /* read by js/manifolds.js */
-    color-scheme: dark;
+    --bg: #f7f3e8;        /* ivory */
+    --text: #1d2a22;      /* green-black ink */
+    --muted: #5f6b61;
+    --bar: #ede6d2;       /* deeper ivory for the top bar */
+    --line: #ddd4bd;
+    --lead: #1e4a33;      /* dark green: name, headings */
+    --link: #1f5a3c;
+    --point: #2b3a30;     /* read by js/manifolds.js */
+    --accent: #2c6e49;    /* read by js/manifolds.js */
+    color-scheme: light;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
