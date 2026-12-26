@@ -41,7 +41,6 @@ sup.refs { font-size: 0.72em; line-height: 0; margin-left: 0.08em; }
     color: var(--lead);
     margin-bottom: 0.8rem;
 }
-.intro { font-weight: 500; }
 .aside { color: var(--muted); }
 .aside a { color: var(--muted); }
 
@@ -75,7 +74,13 @@ footer { color: var(--muted); font-size: 14px; }
 .bar nav { display: flex; flex-wrap: wrap; gap: 0.2rem 2rem; }
 .bar nav a { color: var(--text); }
 .row { display: grid; grid-template-columns: 234px minmax(0, 1fr); gap: 32px; padding-top: 48px; }
-.portrait img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 30% 10%; }
+.portrait {
+    position: relative; display: block; width: 100%; align-self: start; padding: 0; border: 0; background: none;
+    cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.portrait img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 100%; }
+.portrait .other { position: absolute; inset: 0; height: 100%; object-position: 30% 10%; opacity: 0; transition: opacity 0.2s; }
+.portrait.swapped .other { opacity: 1; }
 #hero-manifold { aspect-ratio: 1 / 1; }
 .row-work .side { padding-top: 0; }
 footer { margin-top: 56px; padding: 20px 0 32px; }

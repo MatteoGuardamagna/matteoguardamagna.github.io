@@ -16,7 +16,7 @@
     <meta property="og:title" content="Matteo Guardamagna — The Developmental Algorithms of Natural Behavior">
     <meta property="og:description" content="How neural computations emerge from developing circuits, are calibrated by the developing body and become anchored to the world.">
     <meta property="og:url" content="https://matteoguardamagna.github.io/">
-    <meta property="og:image" content="https://matteoguardamagna.github.io/images/profile-pic.png">
+    <meta property="og:image" content="https://matteoguardamagna.github.io/images/profile-portrait.jpg">
     <meta name="twitter:card" content="summary">
 
     <!-- SEO: JSON-LD Structured Data to help Google link your name to your profile -->
@@ -26,7 +26,7 @@
       "@type": "Person",
       "name": "Matteo Guardamagna",
       "url": "https://matteoguardamagna.github.io/",
-      "image": "https://matteoguardamagna.github.io/images/profile-pic.png",
+      "image": "https://matteoguardamagna.github.io/images/profile-portrait.jpg",
       "jobTitle": "Postdoctoral Fellow",
       "worksFor": {
         "@type": "Organization",
@@ -65,7 +65,10 @@
     <main id="top" class="wrap" itemscope itemtype="http://schema.org/Person">
         <meta itemprop="url" content="https://matteoguardamagna.github.io/">
         <section class="row">
-            <div class="portrait"><img itemprop="image" src="images/profile-pic.png" alt="Matteo Guardamagna giving a talk" width="1102" height="1362"></div>
+            <button class="portrait" type="button" aria-label="Matteo Guardamagna. Switch photo">
+                <img itemprop="image" src="images/profile-portrait.jpg" alt="" width="900" height="1206">
+                <img class="other" src="images/profile-pic.png" alt="" width="1102" height="1362">
+            </button>
             <div class="text-col">
             <p class="label">About me</p>
             <h1 class="lead" itemprop="name">Matteo Guardamagna</h1>
@@ -101,10 +104,6 @@
             <div class="text-col">
             <p class="label">About my research</p>
             <h2 class="lead">The Developmental Algorithms of Natural Behavior</h2>
-            <p class="intro">
-                Studying population dynamics in development, linking neural computation to behavior beyond the
-                level of single cells.
-            </p>
             <p>
                 My work aims to understand (i) how population codes emerge in developing circuits, (ii) how they are
                 calibrated by the developing body and brain states, and (iii) how they become anchored to the animal’s
@@ -180,6 +179,16 @@
         </div>
     </footer>
 
+    <script>
+        // Portrait: mouse over (or tap, on touch screens) shows the other photo.
+        (function () {
+            var p = document.querySelector('.portrait');
+            function show(on) { p.classList.toggle('swapped', on); }
+            p.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') show(true); });
+            p.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') show(false); });
+            p.addEventListener('click', function (e) { if (e.pointerType !== 'mouse') show(!p.classList.contains('swapped')); });
+        })();
+    </script>
     <script src="js/manifolds.js" defer></script>
 </body>
 </html>
